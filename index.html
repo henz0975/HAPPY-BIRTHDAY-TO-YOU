@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy Birthday 🎂</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="video2.mp4" type="audio/mp4">
+</audio>
+
+<div class="container">
+
+  <h1>🎉 HAPPY BIRTHDAY 🎂</h1>
+
+  <div class="buttons">
+    <button id="musicToggle">🎵 Toggle Music</button>
+    <button id="mysteryBtn">🎁 Unlock Secret</button>
+    <button id="randomBtn">✨ Random Background</button>
+  </div>
+
+  <p id="message"></p>
+
+  <h2>📸 Memories</h2>
+  <div class="gallery">
+    <img src="photo1.jpg" class="photo">
+    <img src="photo2.jpg" class="photo">
+    <img src="photo3.jpg" class="photo">
+    <img src="photo4.jpg" class="photo">
+    <img src="photo5.jpg" class="photo">
+  </div>
+
+  <h2>🎥 Special Video</h2>
+  <video controls class="video">
+    <source src="birthday.mp4" type="video/mp4">
+  </video>
+
+</div>
+
+<!-- FULLSCREEN VIEWER -->
+<div id="viewer">
+  <span id="closeViewer">✖</span>
+  <img id="viewImg">
+</div>
+
+<!-- SECRET POPUP -->
+<div id="popup">
+  <div class="popupContent">
+    <h2>🎊 Surprise 🎊</h2>
+
+    <p id="secretText"></p>
+
+    <div class="secretPics">
+      <img src="photo6.jpg">
+      <img src="photo7.jpg">
+    </div>
+
+    <button id="closePopup">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
